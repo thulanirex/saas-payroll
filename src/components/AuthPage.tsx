@@ -14,7 +14,7 @@ export const AuthPage = () => {
             <span className="text-white font-bold text-2xl">PP</span>
           </div>
           <h1 className="text-3xl font-bold text-gray-900 mb-2">FRA Payroll System</h1>
-          <p className="text-gray-600 text-sm">Powered by Syndicate Solutions</p>
+          <p className="text-gray-600 text-sm">Powered by Synergy Plus Business Solutions</p>
         </div>
 
         <Tabs defaultValue="login" className="w-full">
